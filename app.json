@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "DesignSystemPortfolioFull",
+    "slug": "design-system-portfolio-full",
+    "scheme": "dspf",
+    "version": "1.0.0",
+    "sdkVersion": "51.0.0",
+    "platforms": ["ios", "android", "web"],
+    "assetBundlePatterns": ["**/*"]
+  }
+}
